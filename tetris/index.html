@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris - Vanilla JS</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel left">
+        <h2>TETRIS</h2>
+        <div class="stat"><span>점수</span><strong id="score">0</strong></div>
+        <div class="stat"><span>레벨</span><strong id="level">1</strong></div>
+        <div class="stat"><span>라인</span><strong id="lines">0</strong></div>
+
+        <div class="box">
+          <h3>HOLD (C)</h3>
+          <canvas id="hold" width="120" height="120" aria-label="hold preview"></canvas>
+        </div>
+
+        <div class="help">
+          <h3>조작</h3>
+          <ul>
+            <li>← / → : 이동</li>
+            <li>↓ : 소프트드롭</li>
+            <li>Space : 하드드롭</li>
+            <li>Z / X : 회전</li>
+            <li>C : 홀드</li>
+            <li>P : 일시정지</li>
+            <li>R : 재시작</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="board-wrap">
+        <canvas id="board" width="300" height="600" aria-label="tetris board"></canvas>
+        <div id="overlay" class="overlay hidden"></div>
+      </section>
+
+      <section class="panel right">
+        <div class="box">
+          <h3>NEXT</h3>
+          <canvas id="next" width="120" height="120" aria-label="next preview"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
